@@ -1,0 +1,16 @@
+# Terraform: archivos locales, estado y variables privadas
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+*.tfvars
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+
+# Paquetes de Lambda y secretos locales
+*.zip
+.env
